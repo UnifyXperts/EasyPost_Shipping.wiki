@@ -27,6 +27,8 @@ The page has three tabs. A line at the top of every tab shows the state: EasyPos
 
 The **Sync Carrier Accounts** button is at the top right of every tab.
 
+![EasyPost Settings, Connection tab, in the test environment](images/easypost-settings-page.png)
+
 ## 5. Procedure
 
 ### 5.1 Connect to EasyPost
@@ -65,6 +67,8 @@ The table has these columns:
 If the table is empty, the app rates every account. Sync again when you add or remove an account in EasyPost. The sync keeps your **Enabled** choices.
 
 The sync also makes a **Parcel Service** for each carrier.
+
+![Carrier Accounts table on the Shipping tab](images/easypost-settings-carrier-accounts.png)
 
 The sync also adds the services of each carrier to **Parcel Service Type**, for example FedEx Ground or USPS Priority. These are the services in the **Shipping Service** field of the Sales Order, the Delivery Note and the Shipment. A new service is enabled. A service that is there already is not changed, so a service that you disabled stays disabled. If EasyPost does not give the services, the page says so, and the accounts are synced anyway.
 

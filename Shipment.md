@@ -47,6 +47,8 @@ The section also shows the **Sales Order** of the Delivery Notes as a link, with
 
 An item with a weight of 0 has no **Weight Per Unit** on the Item. Set it on the Item.
 
+![A Shipment made from a Delivery Note](images/shipment-from-delivery-note.png)
+
 ### 3.2 Choose Who Pays
 
 **Bill Shipping To** shows **Our Account** for most orders. The label is then billed to your company.
@@ -85,6 +87,8 @@ To save a size that you entered by hand, click **Add Template**. You can import 
 
 Weights and sizes use the units from EasyPost Settings. The Shipment shows a note with the units under the parcel table.
 
+![Parcels of a Shipment, with the Parcel Template](images/shipment-parcels.png)
+
 ### 3.4 Enter Shipment Details
 
 1. Confirm the **Value of Goods**.
@@ -121,6 +125,8 @@ To pick another service for a Shipment with a Shipping Service, click **Tools â†
 Rates are made for the addresses, contacts and parcels that the Shipment has at that moment. If one of them changes after the rates, **Buy Label** refuses with "The details of this Shipment changed after the rates were made". Click **Compare Rates** again.
 
 After the purchase, the Shipment status is **Booked**. The Delivery Notes get the carrier, the tracking number and the tracking link.
+
+![Rates of a Shipment after Compare Rates](images/shipment-compare-rates.png)
 
 ### 3.7 Print the Label
 

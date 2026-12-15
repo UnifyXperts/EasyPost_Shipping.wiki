@@ -34,6 +34,8 @@ This applies to Sales and Stock users who make Sales Orders, Delivery Notes and 
 
 A customer can have many accounts. Only one account can be the default.
 
+![Customer Shipping Account form](images/customer-shipping-account.png)
+
 ### 5.2 Import Many Accounts
 
 You can load a list of accounts with **Data Import**:

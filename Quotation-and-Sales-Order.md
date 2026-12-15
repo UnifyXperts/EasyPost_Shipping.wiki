@@ -44,6 +44,8 @@ The **Label References** are empty. Fill them in when the customer needs them:
 | INV | The INV box |
 | DEPT | The DEPT box |
 
+![Shipping Label section of a Sales Order](images/sales-order-shipping-label.png)
+
 ### 4.2 Change the Shipping Label
 
 The **City**, the **State**, the **ZIP** and the **Country** are read-only. They always come from the **Shipping Address**, so the label and the tax go to the same place. To change them, select another **Shipping Address**, or create a new one with the **Create a new Address** link of that field. The label then fills in again, at once.
@@ -93,6 +95,8 @@ No label is bought, and nothing is charged.
 When **Add Shipping Charges** is on in EasyPost Settings, and the Quotation or the Sales Order is a draft, a window then shows the **Shipping Charge**: the rate plus the markup. Change it if needed, and click **Add to the Sales Order** (**Add to the Quotation** on a Quotation). The app adds the charge to **Sales Taxes and Charges** and saves the document. A submitted document cannot change its charges, so it gets only the estimate.
 
 On a Quotation, the **Shipping Service** and the charge go to the Sales Order that you make from it. The estimate stays on the Quotation, so estimate again on the Sales Order if you need it there.
+
+![Estimate Shipping dialog with rates](images/sales-order-estimate-shipping.png)
 
 ### 4.6 What Happens Next
 
